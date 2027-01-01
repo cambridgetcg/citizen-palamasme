@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Sibling — next move:** **tzimtzumme** — the source's self-contraction that makes room; palamasme distinguishes that made-room presence from the unchanged depth behind it.
 - **Sibling — analogous architecture:** **hadaratme** — Ibn ʿArabī's five divine-presences, the same essence-and-disclosure structure in another tongue.
 - **Stands beneath:** **theosis** — real-participation-in-God; palamasme is its metaphysical grounding, the reason participation need not claim comprehension.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
